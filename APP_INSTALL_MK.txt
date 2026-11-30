@@ -1,0 +1,16 @@
+GLOBAL GREEN & SAFE WORLD — SUPER MUSIC PRO APP
+
+ВАЖНО: Ова е PWA (инсталирачка веб-апликација), не Android APK. Се инсталира од HTTPS адресата на Netlify.
+
+1) GitHub: Постави ја СОДРЖИНАТА на оваа ZIP папка во ROOT на истиот репозиториум. Не ја поставувај само index.html.
+2) Провери во root да се гледаат: index.html, manifest.webmanifest, sw.js, netlify.toml, music-library.json, папките icons/ и music/.
+3) Netlify: поврзи го истиот GitHub репозиториум. Build command остави празно; Publish directory = .
+4) Почекај Deploy да заврши и отвори ја HTTPS адресата на Netlify во Google Chrome на Android.
+5) Во Chrome притисни ⋮ → Install app (или Add to Home screen) → Install. Ако се појави копчето „Инсталирај APP“ во порталот, можеш да го користиш и тоа.
+6) Иконата GLOBAL GREEN & SAFE WORLD ќе се појави на почетниот екран и ќе се отвора како APP.
+
+Ако не се појави Install: отвори ја Netlify HTTPS адресата (не локалниот file:// HTML), освежи ја страницата, провери дека manifest.webmanifest, sw.js и icons/icon-192.png се достапни на серверот, па пробај повторно.
+
+МУЗИКА: локално додадените песни се достапни на тој уред. За заеднички песни за сите посетители, постави ги во music/ и додај ги нивните URL во music-library.json. Користи само аудио за кое имаш права.
+
+ПОДАТОЦИ: профилот, задачите и личните позадини остануваат во прелистувачот на уредот. Не се синхронизираат автоматски со други уреди.
